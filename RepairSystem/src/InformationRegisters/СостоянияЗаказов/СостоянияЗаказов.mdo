@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5e12fb9a-84b5-428c-a0f2-3d57f6887e3a">
+  <producedTypes>
+    <selectionType typeId="33022cb3-ae97-4e69-87ee-04a5f343a1f3" valueTypeId="294e6d16-6c73-46b7-9dbd-a75754fbb72f"/>
+    <listType typeId="35186634-a204-4d43-8538-8b229f38a307" valueTypeId="9f2454e1-7528-4f0d-b58d-59d5f79fab1c"/>
+    <managerType typeId="ae366c40-2329-4a1b-ba99-0588c0801135" valueTypeId="a1526152-5a18-4f31-9344-672fbfbf43eb"/>
+    <recordSetType typeId="5020b05c-f4ba-4237-aba6-22c3e9e53d25" valueTypeId="df4b8660-0ed8-49d6-9e81-7ba41e8d9f7e"/>
+    <recordKeyType typeId="7a34858b-4cb5-4ce3-aae6-048f4b5e30b4" valueTypeId="aebe6580-3dd2-4a50-ab80-7eed103869cc"/>
+    <recordType typeId="ee30ffdb-2b10-4021-a33f-f68098edd6b6" valueTypeId="42f339f8-5486-43b7-9aa0-4a62784df217"/>
+    <recordManagerType typeId="19387807-c378-4462-907c-7d53556fbdbb" valueTypeId="abe28d94-7647-4585-95da-c2dbbc2c06d8"/>
+  </producedTypes>
+  <name>СостоянияЗаказов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния заказов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="d06c5ce2-1437-4624-b550-4142941f8963">
+    <name>Состояние</name>
+    <synonym>
+      <key>ru</key>
+      <value>Состояние</value>
+    </synonym>
+    <type>
+      <types>EnumRef.СостоянияЗаказов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <dimensions uuid="f3830b51-d80d-48cb-af1d-c359201d027c">
+    <name>Заказ</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заказ</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаказКлиента</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>
