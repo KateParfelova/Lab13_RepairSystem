@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="5a4d12d1-14a7-4f7d-bcb6-fc4ccc052def">
+  <producedTypes>
+    <objectType typeId="cdbf6895-a87b-42f7-a54a-f61171dfd9e8" valueTypeId="90a40607-2511-4e10-97bf-10472082490a"/>
+    <refType typeId="dd8e6ba1-192f-4a5e-8031-d9dd2de4031f" valueTypeId="d2f4e477-0ed3-419e-a0c3-116611c26b54"/>
+    <selectionType typeId="4ec54aa7-cafd-452d-aead-a919116090ce" valueTypeId="12117611-7e99-4d02-bc17-986e4e61b868"/>
+    <listType typeId="97fa358c-661f-4c1f-a4d7-813c48bc7160" valueTypeId="2b1bb39a-761e-4998-bfa2-9da32e64d9c9"/>
+    <managerType typeId="da4ae540-33db-4b16-89fe-ed81e00f597f" valueTypeId="20ec4a5c-c809-45cb-a393-d99a056e46dc"/>
+  </producedTypes>
+  <name>Товары</name>
+  <synonym>
+    <key>ru</key>
+    <value>Товары</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Товары.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Товары.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="727b72b5-2854-4e59-906d-c6af04b59888">
+    <name>Цена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цена</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

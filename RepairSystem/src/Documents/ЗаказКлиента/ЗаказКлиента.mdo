@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="4d0f19aa-8c19-4c0e-91e9-a68b7257d7de">
+  <producedTypes>
+    <objectType typeId="09f65c95-5fda-4cb9-b577-964229dbfdf1" valueTypeId="db6fc2af-49fe-4097-91b7-ee7e83b07cbc"/>
+    <refType typeId="7e2c750e-3d08-4f55-b23b-0e33d10f78c3" valueTypeId="2232b30a-8984-4e81-97b2-fb9ede598e25"/>
+    <selectionType typeId="7460e920-ea32-4c57-a64c-4477057a48fa" valueTypeId="e58b0999-536a-4f4a-8c22-f75c973278f6"/>
+    <listType typeId="329b2a2a-cb83-43c8-8c93-5303525be311" valueTypeId="f13e16e2-2c59-440d-99eb-08132306d997"/>
+    <managerType typeId="d06d1d2b-e4a3-4f2a-be0b-45b331487e77" valueTypeId="1dbbf4b9-be22-4fc2-a81b-c2bf7c135549"/>
+  </producedTypes>
+  <name>ЗаказКлиента</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заказ клиента</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ЗаказКлиента.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <registerRecords>AccumulationRegister.ОстаткиТоваров</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="28b66369-dabf-4f52-86af-d72d9adf75dc">
+    <name>Клиент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Клиент</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="b24aaa1e-d12a-43d1-b848-2a6f65d390d0">
+    <producedTypes>
+      <objectType typeId="e6ad45a1-bc29-4bc8-af67-990f45bf2d0b" valueTypeId="15ffbf92-68cd-4403-861c-922879f59d30"/>
+      <rowType typeId="c49be384-ece4-4254-a95f-8302d130be22" valueTypeId="81114b85-4193-44d8-a7f7-2f6d4fb4572b"/>
+    </producedTypes>
+    <name>Товары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товары</value>
+    </synonym>
+    <attributes uuid="9cc34637-a8f9-422d-bf4b-e2abbb373b71">
+      <name>Товар</name>
+      <synonym>
+        <key>ru</key>
+        <value>Товар</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Товары</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="d67745e3-fcac-46eb-b1e1-766aba1ee722">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Document>

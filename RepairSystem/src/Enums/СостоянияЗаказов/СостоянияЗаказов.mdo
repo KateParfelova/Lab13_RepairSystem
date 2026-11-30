@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d4dcacce-632e-4f0e-80ea-5d12a16aa297">
+  <producedTypes>
+    <refType typeId="cf8baa7f-da67-48c4-b1b2-38446f6cf89e" valueTypeId="721ae74c-a0fb-46e8-a258-e6cee7dc50db"/>
+    <listType typeId="f612974d-79c6-462a-87ba-e859b0b36afe" valueTypeId="fc25e28f-af87-4064-b476-0252e5712171"/>
+    <managerType typeId="483a99c6-8eff-4cc1-a204-a89896718b3d" valueTypeId="d3d41559-0e7d-483a-9e8b-36a723d4a368"/>
+  </producedTypes>
+  <name>СостоянияЗаказов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Состояния заказов</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>QuickChoice</choiceMode>
+  <enumValues uuid="7f86f4ff-f969-43ce-8af2-a7296255cec1">
+    <name>Зарезервирован</name>
+    <synonym>
+      <key>ru</key>
+      <value>Зарезервирован</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="f61f5acc-ac78-42b2-af22-7aa8cbec8a04">
+    <name>ЧастичноОтгружен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Частично отгружен</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2168812f-b17d-4245-a6d5-27b0114177e3">
+    <name>Отгружен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отгружен</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>
