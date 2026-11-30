@@ -41,4 +41,5 @@
   <catalogs>Catalog.Клиенты</catalogs>
   <catalogs>Catalog.СпособыДоставки</catalogs>
   <catalogs>Catalog.Товары</catalogs>
+  <accumulationRegisters>AccumulationRegister.ОстаткиТоваров</accumulationRegisters>
 </mdclass:Configuration>
