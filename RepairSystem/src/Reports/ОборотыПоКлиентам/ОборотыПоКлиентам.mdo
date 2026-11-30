@@ -10,6 +10,7 @@
     <value>Обороты по клиентам</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
+  <mainDataCompositionSchema>Report.ОборотыПоКлиентам.Template.Макет</mainDataCompositionSchema>
   <templates uuid="ebc31643-dfbe-4471-8d3a-8401e3796160">
     <name>Макет</name>
     <synonym>
