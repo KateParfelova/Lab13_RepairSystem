@@ -41,5 +41,8 @@
   <catalogs>Catalog.Клиенты</catalogs>
   <catalogs>Catalog.СпособыДоставки</catalogs>
   <catalogs>Catalog.Товары</catalogs>
+  <documents>Document.ЗаказКлиента</documents>
+  <enums>Enum.СостоянияЗаказов</enums>
+  <informationRegisters>InformationRegister.СостоянияЗаказов</informationRegisters>
   <accumulationRegisters>AccumulationRegister.ОстаткиТоваров</accumulationRegisters>
 </mdclass:Configuration>
