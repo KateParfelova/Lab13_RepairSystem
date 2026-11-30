@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fe0009bc-868a-46af-982a-629992ae157a">
+  <producedTypes>
+    <objectType typeId="47d88e4a-9e54-4e80-8d50-7704322d5862" valueTypeId="f501e101-04e6-42fb-af59-679414087a79"/>
+    <refType typeId="ae61cba1-c9f3-44d0-8e00-89c8da4d0209" valueTypeId="b4f7b97f-e1db-4a94-9142-525a2d2720f4"/>
+    <selectionType typeId="be625713-1641-4986-8225-25e800d7ae60" valueTypeId="4512d343-a58b-4984-a646-b12802bf8679"/>
+    <listType typeId="f5fda2f0-28a5-44f4-9f74-18baf6231933" valueTypeId="d805d3f4-10b3-4d6c-b343-c04883d42a59"/>
+    <managerType typeId="f60e0eb2-92f9-4a7b-a10e-9bd0b2bf8fbf" valueTypeId="3df16bdd-0ba6-451c-8f60-e0330ad49be5"/>
+  </producedTypes>
+  <name>СпособыДоставки</name>
+  <synonym>
+    <key>ru</key>
+    <value>Способы доставки</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.СпособыДоставки.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.СпособыДоставки.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="b62a8825-366d-4374-8560-29dae4928e6d">
+    <name>Описание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>

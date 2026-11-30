@@ -39,5 +39,6 @@
     <languageCode>ru</languageCode>
   </languages>
   <catalogs>Catalog.Клиенты</catalogs>
+  <catalogs>Catalog.СпособыДоставки</catalogs>
   <catalogs>Catalog.Товары</catalogs>
 </mdclass:Configuration>
