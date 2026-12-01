@@ -42,7 +42,10 @@
   <catalogs>Catalog.СпособыДоставки</catalogs>
   <catalogs>Catalog.Товары</catalogs>
   <documents>Document.ЗаказКлиента</documents>
+  <documents>Document.ОтгрузкаТоваров</documents>
+  <documents>Document.ПоступлениеТоваров</documents>
   <enums>Enum.СостоянияЗаказов</enums>
+  <reports>Report.ОборотыПоКлиентам</reports>
   <reports>Report.ОстаткиНаСкладе</reports>
   <informationRegisters>InformationRegister.СостоянияЗаказов</informationRegisters>
   <accumulationRegisters>AccumulationRegister.ОстаткиТоваров</accumulationRegisters>
