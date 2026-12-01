@@ -14,22 +14,22 @@
 			</role>
 		</field>
 		<field xsi:type="DataSetFieldField">
-			<dataPath>НаСкладе</dataPath>
-			<field>НаСкладе</field>
+			<dataPath>КоличествоНаСкладе</dataPath>
+			<field>КоличествоНаСкладе</field>
 			<title xsi:type="v8:LocalStringType">
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>На складе</v8:content>
+					<v8:content>Количество на складе</v8:content>
 				</v8:item>
 			</title>
 		</field>
 		<field xsi:type="DataSetFieldField">
-			<dataPath>ВРезерве</dataPath>
-			<field>ВРезерве</field>
+			<dataPath>КоличествоВРезерве</dataPath>
+			<field>КоличествоВРезерве</field>
 			<title xsi:type="v8:LocalStringType">
 				<v8:item>
 					<v8:lang>ru</v8:lang>
-					<v8:content>В резерве</v8:content>
+					<v8:content>Количество в резерве</v8:content>
 				</v8:item>
 			</title>
 		</field>
@@ -43,15 +43,57 @@
 				</v8:item>
 			</title>
 		</field>
+		<field xsi:type="DataSetFieldField">
+			<dataPath>ВидДвижения</dataPath>
+			<field>ВидДвижения</field>
+		</field>
 		<dataSource>ИсточникДанных1</dataSource>
 		<query>ВЫБРАТЬ
-    Остатки.Товар КАК Товар,
-    Остатки.КоличествоНаСкладеОстаток КАК НаСкладе,
-    Остатки.КоличествоВРезервеОстаток КАК ВРезерве,
-    Остатки.КоличествоНаСкладеОстаток
-        - Остатки.КоличествоВРезервеОстаток КАК Свободно
+    Движения.Товар КАК Товар,
+
+    СУММА(
+        ВЫБОР
+            КОГДА Движения.ВидДвижения =
+                ЗНАЧЕНИЕ(ВидДвиженияНакопления.Приход)
+            ТОГДА Движения.КоличествоНаСкладе
+            ИНАЧЕ -Движения.КоличествоНаСкладе
+        КОНЕЦ
+    ) КАК КоличествоНаСкладе,
+
+    СУММА(
+        ВЫБОР
+            КОГДА Движения.ВидДвижения =
+                ЗНАЧЕНИЕ(ВидДвиженияНакопления.Приход)
+            ТОГДА Движения.КоличествоВРезерве
+            ИНАЧЕ -Движения.КоличествоВРезерве
+        КОНЕЦ
+    ) КАК КоличествоВРезерве,
+
+    СУММА(
+        ВЫБОР
+            КОГДА Движения.ВидДвижения =
+                ЗНАЧЕНИЕ(ВидДвиженияНакопления.Приход)
+            ТОГДА Движения.КоличествоНаСкладе
+                - Движения.КоличествоВРезерве
+            ИНАЧЕ -(Движения.КоличествоНаСкладе
+                - Движения.КоличествоВРезерве)
+        КОНЕЦ
+    ) КАК Свободно
+
 ИЗ
-    РегистрНакопления.ОстаткиТоваров.Остатки() КАК Остатки</query>
+    (
+        ВЫБРАТЬ
+            Остатки.Товар КАК Товар,
+            Остатки.ВидДвижения КАК ВидДвижения,
+            Остатки.КоличествоНаСкладе КАК КоличествоНаСкладе,
+            Остатки.КоличествоВРезерве КАК КоличествоВРезерве
+        ИЗ
+            РегистрНакопления.ОстаткиТоваров КАК Остатки
+    ) КАК Движения
+
+СГРУППИРОВАТЬ ПО
+    Движения.Товар
+</query>
 	</dataSet>
 	<calculatedField>
 		<dataPath>Свободно</dataPath>
@@ -64,33 +106,13 @@
 		</title>
 	</calculatedField>
 	<totalField>
-		<dataPath>НаСкладе</dataPath>
-		<expression>Сумма(НаСкладе)</expression>
+		<dataPath>КоличествоВРезерве</dataPath>
+		<expression>Сумма(КоличествоВРезерве)</expression>
 	</totalField>
 	<totalField>
-		<dataPath>ВРезерве</dataPath>
-		<expression>Сумма(ВРезерве)</expression>
+		<dataPath>КоличествоНаСкладе</dataPath>
+		<expression>Сумма(КоличествоНаСкладе)</expression>
 	</totalField>
-	<totalField>
-		<dataPath>Свободно</dataPath>
-		<expression>Сумма(Свободно)</expression>
-	</totalField>
-	<parameter>
-		<name>Период</name>
-		<title xsi:type="v8:LocalStringType">
-			<v8:item>
-				<v8:lang>ru</v8:lang>
-				<v8:content>Период</v8:content>
-			</v8:item>
-		</title>
-		<valueType>
-			<v8:Type>xs:dateTime</v8:Type>
-			<v8:DateQualifiers>
-				<v8:DateFractions>DateTime</v8:DateFractions>
-			</v8:DateQualifiers>
-		</valueType>
-		<useRestriction>false</useRestriction>
-	</parameter>
 	<settingsVariant>
 		<dcsset:name>Основной</dcsset:name>
 		<dcsset:presentation xsi:type="xs:string">Основной</dcsset:presentation>
@@ -103,25 +125,17 @@
 					<dcsset:field>Свободно</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>НаСкладе</dcsset:field>
+					<dcsset:field>КоличествоВРезерве</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>ВРезерве</dcsset:field>
+					<dcsset:field>КоличествоНаСкладе</dcsset:field>
 				</dcsset:item>
 			</dcsset:selection>
-			<dcsset:filter>
-				<dcsset:item xsi:type="dcsset:FilterItemComparison">
-					<dcsset:left xsi:type="dcscor:Field">Товар</dcsset:left>
-					<dcsset:comparisonType>Equal</dcsset:comparisonType>
-					<dcsset:right xsi:nil="true"/>
-					<dcsset:userSettingID>e64dd206-b7d2-4638-ab5d-16edc00296d0</dcsset:userSettingID>
-				</dcsset:item>
-			</dcsset:filter>
 			<dcsset:item xsi:type="dcsset:StructureItemGroup">
 				<dcsset:groupItems>
 					<dcsset:item xsi:type="dcsset:GroupItemField">
 						<dcsset:field>Товар</dcsset:field>
-						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:groupType>Hierarchy</dcsset:groupType>
 						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
 					</dcsset:item>
 				</dcsset:groupItems>

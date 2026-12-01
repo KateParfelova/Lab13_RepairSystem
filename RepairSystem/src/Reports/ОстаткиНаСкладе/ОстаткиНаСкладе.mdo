@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="96d1548b-54a0-4f74-88b4-c500a3e9284a">
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="aba5fdc0-ec9f-44d7-9370-2a8313e4ac13">
   <producedTypes>
-    <objectType typeId="af6b696a-8374-4269-804f-cb2974d2741c" valueTypeId="1f7aa66f-6f4c-45f1-8198-9c78b14cdb8e"/>
-    <managerType typeId="9619773f-80be-472e-a1dd-76d10ef90c49" valueTypeId="dabda55a-466a-469d-9c6b-dabf78ee426d"/>
+    <objectType typeId="12d97e28-c1ff-497e-a574-b3f79f465189" valueTypeId="1756dfc6-c80a-4725-94ce-6ea64ae28613"/>
+    <managerType typeId="c3d63a01-9b47-4c2b-b8d0-0200ec77b2d1" valueTypeId="ebebbb54-4733-4bdc-a28a-64048141f43e"/>
   </producedTypes>
   <name>ОстаткиНаСкладе</name>
   <synonym>
@@ -11,7 +11,7 @@
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <mainDataCompositionSchema>Report.ОстаткиНаСкладе.Template.Макет</mainDataCompositionSchema>
-  <templates uuid="5f36ecc6-af38-4830-9fc5-0dc8446ed88a">
+  <templates uuid="021a4664-7473-4af6-b98d-ca004f5c8ff6">
     <name>Макет</name>
     <synonym>
       <key>ru</key>
