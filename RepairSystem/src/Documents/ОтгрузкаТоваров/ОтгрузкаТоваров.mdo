@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="02bef01f-4bbf-49a4-b19d-53f90165d5fa">
+  <producedTypes>
+    <objectType typeId="f51e9016-907f-4c3c-b727-03df766d76e6" valueTypeId="97a48b33-1368-4f04-8100-2ca9e6c1f1f1"/>
+    <refType typeId="d5abe133-fa45-4fd6-aed0-9268f8eb2f09" valueTypeId="1ed8afcb-2305-4717-933a-a09be466ef41"/>
+    <selectionType typeId="e8e93720-7316-4078-a222-ea5338d0284c" valueTypeId="f340dd25-9f08-487f-9578-f061661c1ab4"/>
+    <listType typeId="4151ca64-b3d4-4e86-aee2-575a362dd510" valueTypeId="e04d2320-4894-4d80-8477-81407137d2ff"/>
+    <managerType typeId="3f68d312-2714-4257-b557-850dd08311c6" valueTypeId="2e302dbf-f7d9-4630-8def-c41a3b02a5ac"/>
+  </producedTypes>
+  <name>ОтгрузкаТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Отгрузка товаров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ОтгрузкаТоваров.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ОтгрузкаТоваров.Form.ФормаДокумента</defaultObjectForm>
+  <registerRecords>AccumulationRegister.ОстаткиТоваров</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <attributes uuid="b9d1d304-4440-49a2-a4b1-90b85a78f0f6">
+    <name>ЗаказКлиента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Заказ клиента</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.ЗаказКлиента</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="d6888eae-a476-4df8-b9e8-ff37e0989d6b">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="5d4dfe9c-bbf2-467f-88c5-db116c44fd43">
+    <producedTypes>
+      <objectType typeId="8c298d84-2b74-40d5-8d36-626ee1f87192" valueTypeId="ced7b986-4275-4bb3-b386-5872fd029a2f"/>
+      <rowType typeId="36851383-60ea-4e75-bb0f-8960f42aaf57" valueTypeId="5befc74a-afd7-4173-bc09-1f9e9fe35d8e"/>
+    </producedTypes>
+    <name>Товары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товары</value>
+    </synonym>
+    <attributes uuid="d2f5b3d9-3fb0-4874-bc9b-8932681e2ce0">
+      <name>Товар</name>
+      <synonym>
+        <key>ru</key>
+        <value>Товар</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Товары</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="aa33904a-2738-4560-9a3f-cf8254473af8">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>15</precision>
+          <scale>3</scale>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Document>
