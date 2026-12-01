@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f28a4efc-f9ec-44d8-87d1-9dd33516b268">
+  <producedTypes>
+    <objectType typeId="8bb0fa9f-857b-434d-b637-126f7ca080c4" valueTypeId="033d6969-aa16-4290-b3b4-40a12a75d6c3"/>
+    <refType typeId="f4599c1f-a597-4da3-8ab8-146a56dd0cdd" valueTypeId="73d4d7a5-791c-475c-a325-f534245439c4"/>
+    <selectionType typeId="28007b5b-b484-4632-bcac-152701358d62" valueTypeId="73ee9c60-de13-48b0-a744-0f8f1f5b3fe5"/>
+    <listType typeId="6e68cb10-c0d8-44e3-9620-23f72c3873c9" valueTypeId="4e7665cb-b546-4d69-ab3c-e273631daeda"/>
+    <managerType typeId="6de6e640-652b-4d8b-9e73-0194e8c53ceb" valueTypeId="56d20bff-f4bf-4f75-b47d-d209a0c42a09"/>
+  </producedTypes>
+  <name>ПоступлениеТоваров</name>
+  <synonym>
+    <key>ru</key>
+    <value>Поступление товаров</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.ПоступлениеТоваров.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultObjectForm>Document.ПоступлениеТоваров.Form.ФормаДокумента</defaultObjectForm>
+  <registerRecords>AccumulationRegister.ОстаткиТоваров</registerRecords>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <forms uuid="1b3555e7-2f5f-4a11-ace4-5be88d3e5f9f">
+    <name>ФормаДокумента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма документа</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <tabularSections uuid="8fda482e-d789-4ee6-bbc4-a9964487cb10">
+    <producedTypes>
+      <objectType typeId="139f3cf7-bd4a-4f78-b028-b7a48c2db0f3" valueTypeId="29ac7820-7c24-4c01-b37d-bc6de434aafb"/>
+      <rowType typeId="b4c184d0-b512-470b-bd1d-f49cc5819a1e" valueTypeId="8bf11eb8-dbee-403e-b606-2af12fdd10da"/>
+    </producedTypes>
+    <name>Товары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товары</value>
+    </synonym>
+    <attributes uuid="1bd86f07-d0e5-44be-b4a0-c3ff61b1dfad">
+      <name>Товар</name>
+      <synonym>
+        <key>ru</key>
+        <value>Товар</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Товары</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="cff65d23-756c-492d-9f28-c6e5fdd1ade9">
+      <name>Количество</name>
+      <synonym>
+        <key>ru</key>
+        <value>Количество</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>13</precision>
+          <nonNegative>true</nonNegative>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Document>
